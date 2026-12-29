@@ -57,3 +57,10 @@ Measured on Node 26 on a 12-core Mac. Results are in `runs/`.
 ## License
 
 MIT. © 2026 SEN LLC
+
+<!-- sen-publish:links -->
+## Links
+
+- 🌐 Demo: https://sen.ltd/portfolio/superpermutation/
+- 📝 記事: https://qiita.com/sen-ltd/items/fb54645ed7f213898d49
+<!-- /sen-publish:links -->
