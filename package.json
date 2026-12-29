@@ -1,0 +1,22 @@
+{
+  "name": "superpermutation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Superpermutations in TypeScript: a browser proof that 153 is the minimum for five symbols, Egan's construction up to 14 symbols, and Chaffin's table for six.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "census": "node tools/census.mts 5 8 5",
+    "verify": "node tools/verify.mts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.5"
+  },
+  "license": "MIT"
+}

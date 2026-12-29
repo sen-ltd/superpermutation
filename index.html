@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Superpermutations: every order in one string</title>
+    <meta name="description" content="The shortest string that contains every order of 5 symbols has 153 characters. Prove it in your browser in a few seconds, then see the 14-episode Haruhi problem." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141518'/%3E%3Cg fill='%23338ced'%3E%3Crect x='6' y='8' width='6' height='7'/%3E%3Crect x='20' y='17' width='6' height='7'/%3E%3C/g%3E%3Cg fill='%23e76624'%3E%3Crect x='13' y='8' width='6' height='7'/%3E%3Crect x='6' y='17' width='6' height='7'/%3E%3C/g%3E%3Cg fill='%23d9b45a'%3E%3Crect x='20' y='8' width='6' height='7'/%3E%3Crect x='13' y='17' width='6' height='7'/%3E%3C/g%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Superpermutations <span>every order in one string</span></h1>
+        <p class="sub">
+          <code>123121321</code> contains all six orders of 1, 2, 3: 123, 231, 312, 213, 132, 321. No shorter string does. For five symbols the shortest has <b>153</b> characters,
+          and this page proves it in your browser. For six symbols nobody knows the answer.
+        </p>
+      </header>
+
+      <div id="wrap">
+        <div class="stage">
+          <h3>read a string <span class="dim">— each new symbol completes a new order, or is wasted</span></h3>
+          <div class="panel">
+            <div class="controls">
+              <label class="pick">symbols <select id="n"></select></label>
+              <label class="pick">string <select id="kind"></select></label>
+              <button id="play" class="primary">play</button>
+              <input id="pos" type="range" min="0" value="0" aria-label="position" />
+            </div>
+            <div class="stats">
+              <div><span class="k">last symbols</span><b id="sWin"></b></div>
+              <div><span class="k">this step</span><b id="sStep"></b></div>
+              <div><span class="k">orders seen</span><b id="sSeen"></b></div>
+              <div><span class="k">wasted</span><b id="sWaste"></b></div>
+            </div>
+            <canvas id="strip" aria-label="the string, one cell per symbol"></canvas>
+            <p class="small dim" id="stripNote">Small, dark cells are wasted: they complete no new order. Click a cell to jump there.</p>
+            <canvas id="grid" aria-label="all orders, lit when seen"></canvas>
+            <p class="small dim" id="gridNote"></p>
+          </div>
+
+          <h3>try your own <span class="dim">— can you do 4 symbols in 33?</span></h3>
+          <div class="panel">
+            <div class="controls"><input id="own" spellcheck="false" inputmode="numeric" aria-label="your string" /></div>
+            <div id="ownInfo" class="small"></div>
+          </div>
+        </div>
+
+        <div class="side">
+          <h3>prove 153 here <span class="dim">— full search in Web Workers</span></h3>
+          <div class="panel">
+            <div class="controls"><button id="go" class="primary">run the proof</button></div>
+            <progress id="prog" value="0" max="1" hidden></progress>
+            <div id="verdict" class="small">A string with all 120 orders and w wasted symbols has 4 + 120 + w characters. The search finds the most orders you can fit for w = 0, 1, 2, … Nothing is preloaded.</div>
+            <div class="scroll short"><table id="proof"></table></div>
+          </div>
+
+          <h3>the Haruhi problem <span class="dim">— a season in every order</span></h3>
+          <div class="panel">
+            <p class="small">You want to watch all episodes of a season in every possible order, back to back. How many episodes is that at least?</p>
+            <div class="controls"><label class="pick">episodes in the season <select id="eps"></select></label><button id="more">watch 200 more</button></div>
+            <table id="haruhi"></table>
+            <p class="small mono" id="watch"></p>
+            <p class="small dim" id="watchNote"></p>
+          </div>
+
+          <h3>six symbols <span class="dim">— how far the search gets</span></h3>
+          <div class="panel"><p class="small" id="sixNote"></p><div class="scroll short"><table id="six"></table></div></div>
+        </div>
+      </div>
+
+      <footer>
+        Source: <a href="https://github.com/sen-ltd/superpermutation">github.com/sen-ltd/superpermutation</a> · MIT · by <a href="https://sen.ltd/">SEN LLC</a>
+      </footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

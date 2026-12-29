@@ -1,0 +1,112 @@
+{
+ "n=5: no string with 152": {
+  "ok": true,
+  "note": "w = 28 cannot reach 120"
+ },
+ "n=5: minimal strings equal the published ones": {
+  "ok": true,
+  "note": 8
+ },
+ "n=5: string number of the mirror image": [
+  7,
+  5,
+  3,
+  4,
+  2,
+  6,
+  1,
+  8
+ ],
+ "n=5: maxima": {
+  "ok": true,
+  "note": {
+   "upTo": 29,
+   "published": 29
+  }
+ },
+ "n=5: all best strings": {
+  "ok": true,
+  "note": {
+   "lists": 29,
+   "strings": 97,
+   "missing": [
+    0
+   ],
+   "diff": []
+  }
+ },
+ "n=6: maxima": {
+  "ok": true,
+  "note": {
+   "upTo": 90,
+   "published": 115
+  }
+ },
+ "n=6: all best strings": {
+  "ok": true,
+  "note": {
+   "lists": 90,
+   "strings": 2101,
+   "missing": [
+    0
+   ],
+   "diff": []
+  }
+ },
+ "n=6: published strings with 872 are complete": {
+  "ok": true,
+  "note": {
+   "strings": 1060,
+   "orders": 720
+  }
+ },
+ "n=9: Egan's string is complete": {
+  "ok": true,
+  "note": {
+   "n": 9,
+   "length": 408966,
+   "orders": 362880,
+   "total": 362880,
+   "repeats": 0,
+   "complete": true,
+   "ms": 412
+  }
+ },
+ "n=10: Egan's string is complete": {
+  "ok": true,
+  "note": {
+   "n": 10,
+   "length": 4037047,
+   "orders": 3628800,
+   "total": 3628800,
+   "repeats": 0,
+   "complete": true,
+   "ms": 3543
+  }
+ },
+ "n=11: Egan's string is complete": {
+  "ok": true,
+  "note": {
+   "n": 11,
+   "length": 43948808,
+   "orders": 39916800,
+   "total": 39916800,
+   "repeats": 0,
+   "complete": true,
+   "ms": 29473
+  }
+ },
+ "n=12: Egan's string is complete": {
+  "ok": true,
+  "note": {
+   "n": 12,
+   "length": 522910089,
+   "orders": 479001600,
+   "total": 479001600,
+   "repeats": 0,
+   "complete": true,
+   "ms": 295690
+  }
+ },
+ "differences": 0
+}
